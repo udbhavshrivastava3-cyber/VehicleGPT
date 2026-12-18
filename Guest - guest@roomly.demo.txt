@@ -1,0 +1,9 @@
+Guest - guest@roomly.demo
+
+Staff - staff@roomly.demo
+
+Manager - manager@roomly.demo
+
+Admin - admin@roomly.demo
+
+Password - RoomlyDemo123

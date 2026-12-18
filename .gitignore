@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Large local data and model files (not pushed to GitHub)
+models/
+backups/
+data/*.db
+data/*.db-*
+*.sqlite
+*.sqlite3
+
+# Node / frontend build output
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Logs and backups
+*.log
+*.bak
+backend_error.log
+
+# Local env
+.env
+.env.local
+
+# Stray files from other projects
+"Guest - guest@roomly.demo.txt"
+bool
+float
+None
+object
+python
+set
+str
+list[str]
+tuple[str
